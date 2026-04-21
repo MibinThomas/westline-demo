@@ -1,0 +1,572 @@
+{
+  "services": [
+    {
+      "slug": "interior-fit-out",
+      "title": "Interior Fit-Out",
+      "metaTitle": " Interior Designing Company in UAE | Westline Fit Out",
+      "metaDescription": "Transform your spaces with Westline, a premier interior designing company in UAE. We deliver style and precision in every project. Call us to plan your fit-out!",
+      "heroImage": "/assets/images/services/interior-fit-out.webp",
+      "overviewImage": "/assets/images/services/interior-fit-out.webp",
+      "shortDescription": "Complete interior fit-out solutions delivered with precision, premium materials, and strict timeline control. From planning to final execution, we transform concepts into fully functional, refined spaces.",
+      "contentOne": {
+        "heading": "Interior Fit-Out ",
+        "paragraphs": [
+          "At Westline Technical Services, we deliver complete interior fit-out solutions that transform concepts into fully functional, refined spaces. From initial planning to final execution, our fit-out services are designed to meet the highest standards of quality, safety, and craftsmanship across residential, commercial, and hospitality projects in Dubai.",
+          "Our team manages every stage with precision ensuring seamless coordination, timely delivery, and results that reflect both aesthetic excellence and long-term performance."
+        ]
+      },
+      "gallery": [
+        {
+          "id": 1,
+          "title": "",
+          "image": "/assets/images/services/interior-fit-out-1.webp"
+        },
+        {
+          "id": 2,
+          "title": "",
+          "image": "/assets/images/services/interior-fit-out-2.webp"
+        },
+        {
+          "id": 3,
+          "title": "",
+          "image": "/assets/images/services/interior-fit-out-3.webp"
+        },
+        {
+          "id": 4,
+          "title": "",
+          "image": "/assets/images/services/interior-fit-out-4.webp"
+        },
+        {
+          "id": 5,
+          "title": "",
+          "image": "/assets/images/services/interior-fit-out-5.webp"
+        },
+        {
+          "id": 6,
+          "title": "",
+          "image": "/assets/images/services/interior-fit-out-6.webp"
+        }
+      ],
+      "contentTwo": {
+        "heading": "Interior Fit-Out Company in Dubai",
+        "paragraphs": [
+          "As a trusted interior fit-out company in Dubai, Westline Technical Services delivers projects that reflect modern lifestyles, evolving workspaces, and refined living environments. Our in-house technical teams allow us to control quality, optimize timelines, and ensure consistency throughout the project lifecycle.",
+          "We collaborate closely with clients, consultants, and stakeholders to ensure every detail aligns with the project vision while adhering to local regulations and international best practices. Our commitment is to deliver interiors that perform beautifully today and remain relevant tomorrow."
+        ]
+      },
+      "contentThree": {
+        "heading": "What We Offer & Why Choose Westline Technical Services",
+        "paragraphs": [
+          "Westline Technical Services provides comprehensive interior fit-out solutions designed to meet the functional, aesthetic, and technical demands of modern spaces. Our scope of work includes interior design coordination and project management, painting works, electrical installations, wall covering solutions, and high-quality carpet and flooring systems. Each service is executed with precision to ensure seamless integration and superior finishing.",
+          "Our end-to-end fit-out execution approach allows us to manage every stage of the project under one roof. With skilled in-house technical teams, we maintain full control over quality, timelines, and workmanship, ensuring consistency across all project phases while using only high-quality materials and finishes.",
+          "What sets Westline Technical Services apart is our transparent project coordination and strong attention to detail. We prioritize clear communication, efficient planning, and timely delivery, ensuring that every project is completed to the highest standards while reflecting the client’s vision and long-term performance expectations."
+        ]
+      },
+      "bannerImage": "/assets/images/services/banner.webp"
+    },
+    {
+      "slug": "residential-interiors",
+      "title": "Residential Interiors",
+      "metaTitle": "  Fit Out Companies in UAE for Homes | Westline Technical",
+      "metaDescription": " Westline stands among top residential fit out companies in UAE. Experience elegant interiors for your home. Contact us for modern, tailored design solutions!",
+      "heroImage": "/assets/images/services/residential-interiors.webp",
+      "overviewImage": "/assets/images/services/residential-interiors.webp",
+      "shortDescription": "Complete residential interior solutions designed for comfort, functionality, and refined aesthetics. From layout planning to final detailing, we create well-balanced living spaces tailored to modern lifestyles.",
+      "contentOne": {
+        "heading": "Residential Interiors",
+        "paragraphs": [
+          "At Westline Technical Services, we design and execute complete residential interior solutions that combine comfort, functionality, and refined aesthetics. Our team manages every aspect of the interior process including layout planning, material selection, joinery, finishes, and detailing to create harmonious living spaces.",
+          "Each residential interior project is carefully tailored to suit individual lifestyle needs while maintaining practicality and long-term durability. From apartments to villas, we ensure cohesive design execution and consistent quality throughout the home."
+        ]
+      },
+      "gallery": [
+        {
+          "id": 1,
+          "title": "",
+          "image": "/assets/images/services/residential-1.webp"
+        },
+        {
+          "id": 2,
+          "title": "",
+          "image": "/assets/images/services/residential-2.webp"
+        },
+        {
+          "id": 3,
+          "title": "",
+          "image": "/assets/images/services/residential-3.webp"
+        },
+        {
+          "id": 4,
+          "title": "",
+          "image": "/assets/images/services/residential-4.webp"
+        },
+        {
+          "id": 5,
+          "title": "",
+          "image": "/assets/images/services/residential-5.webp"
+        },
+        {
+          "id": 6,
+          "title": "",
+          "image": "/assets/images/services/residential-6.webp"
+        }
+      ],
+      "contentTwo": {
+        "heading": "Residential Interior Company in Dubai",
+        "paragraphs": [
+          "As a trusted residential interior company in Dubai, Westline Technical Services delivers turnkey home interior execution with structured planning and quality workmanship. Our experienced team coordinates all trades to ensure smooth workflow and timely project completion.",
+          "We focus on efficient layouts, durable materials, and refined finishes to create comfortable, functional, and long-lasting home interiors that suit modern living standards."
+        ]
+      },
+      "contentThree": {
+        "heading": "Why Choose Our Residential Interiors",
+        "paragraphs": [
+          "Our expertise in residential interior execution ensures practical space planning, clean finishes, and attention to detail across every interior element. We prioritize functionality without compromising on aesthetics.",
+          "With skilled in-house teams and transparent project coordination, we maintain consistent quality throughout the project lifecycle, delivering interiors that are visually appealing, durable, and aligned with the client’s lifestyle needs."
+        ]
+      },
+      "bannerImage": "/assets/images/services/banner.webp"
+    },
+    {
+      "slug": "joinery-custom-furniture",
+      "title": "Joinery & Custom Furniture",
+      "metaTitle": " Custom Joinery Services Dubai | Westline Technical LLC",
+      "metaDescription": " Get elegant custom joinery services in Dubai by Westline. We craft furniture that defines spaces. Enquire now for tailored joinery and furniture solutions!",
+      "heroImage": "/assets/images/services/joinery-custom-furniture.webp",
+      "overviewImage": "/assets/images/services/joinery-custom-furniture.webp",
+      "shortDescription": "Custom joinery and bespoke furniture solutions crafted to maximise space, enhance functionality, and elevate interior aesthetics through precision workmanship and premium finishes.",
+      "contentOne": {
+        "heading": "Joinery & Custom Furniture",
+        "paragraphs": [
+          "At Westline Technical Services, we provide custom joinery and furniture solutions designed to maximise space, improve functionality, and enhance the overall visual appeal of interior environments. Our skilled craftsmen produce wardrobes, kitchen cabinets, storage units, and bespoke woodwork with a strong focus on precision and premium finishes.",
+          "Each joinery element is carefully designed, manufactured, and installed to integrate seamlessly with the interior concept and functional requirements of the space, ensuring both aesthetic consistency and long-term durability."
+        ]
+      },
+      "gallery": [
+        {
+          "id": 1,
+          "title": "",
+          "image": "/assets/images/services/joinery-1.webp"
+        },
+        {
+          "id": 2,
+          "title": "",
+          "image": "/assets/images/services/joinery-2.webp"
+        },
+        {
+          "id": 3,
+          "title": "",
+          "image": "/assets/images/services/joinery-3.webp"
+        },
+        {
+          "id": 4,
+          "title": "",
+          "image": "/assets/images/services/joinery-4.webp"
+        },
+        {
+          "id": 5,
+          "title": "",
+          "image": "/assets/images/services/joinery-5.webp"
+        },
+        {
+          "id": 6,
+          "title": "",
+          "image": "/assets/images/services/joinery-6.webp"
+        }
+      ],
+      "contentTwo": {
+        "heading": "Joinery Company in Dubai",
+        "paragraphs": [
+          "As a trusted joinery and custom furniture company in Dubai, Westline Technical Services delivers precision manufacturing and professional installation for both residential and commercial interiors. Our team ensures accurate site measurements, high-quality materials, and clean, refined finishing.",
+          "We work closely with designers, consultants, and project teams to ensure all joinery elements are delivered on schedule and installed in accordance with approved designs and technical specifications."
+        ]
+      },
+      "contentThree": {
+        "heading": "Why Choose Our Joinery Services",
+        "paragraphs": [
+          "Our joinery services are defined by skilled craftsmanship, superior material selection, and strong attention to detail. Every piece is manufactured with precision to ensure structural integrity, functionality, and refined aesthetics.",
+          "With in-house production capabilities and controlled quality processes, we deliver long-lasting joinery and bespoke furniture solutions that enhance interior spaces and meet long-term performance expectations."
+        ]
+      },
+      "bannerImage": "/assets/images/services/banner.webp"
+    },
+    {
+      "slug": "false-ceiling-partition-works",
+      "title": "False Ceiling & Partition Works",
+      "metaTitle": " Fit Out False Ceiling & Partition Works | Westline UAE",
+      "metaDescription": "Westline offers quality fit out solutions for ceilings and partitions. Enhance style and functionality in every space. Contact us for a design consultation now!",
+      "heroImage": "/assets/images/services/false-ceiling-partition-works.webp",
+      "overviewImage": "/assets/images/services/false-ceiling-partition-works.webp",
+      "shortDescription": "Modern false ceiling designs and partition systems that enhance lighting, acoustics, and space zoning while improving overall interior functionality and visual appeal.",
+      "contentOne": {
+        "heading": "False Ceiling & Partition Works",
+        "paragraphs": [
+          "At Westline Technical Services, we deliver modern false ceiling designs and partition systems that enhance lighting distribution, improve acoustics, and support efficient space zoning. Our solutions are designed to define functional areas while contributing to a clean, refined interior environment.",
+          "Our ceiling and partition works are suitable for residential, retail, and commercial interiors, offering flexible layouts and improved spatial organisation that adapt to evolving usage requirements."
+        ]
+      },
+      "gallery": [
+        {
+          "id": 1,
+          "title": "",
+          "image": "/assets/images/services/ceiling-1.webp"
+        },
+        {
+          "id": 2,
+          "title": "",
+          "image": "/assets/images/services/ceiling-2.webp"
+        },
+        {
+          "id": 3,
+          "title": "",
+          "image": "/assets/images/services/ceiling-3.webp"
+        },
+        {
+          "id": 4,
+          "title": "",
+          "image": "/assets/images/services/ceiling-4.webp"
+        },
+        {
+          "id": 5,
+          "title": "",
+          "image": "/assets/images/services/ceiling-5.webp"
+        },
+        {
+          "id": 6,
+          "title": "",
+          "image": "/assets/images/services/ceiling-6.webp"
+        }
+      ],
+      "contentTwo": {
+        "heading": "False Ceiling & Partition Company in Dubai",
+        "paragraphs": [
+          "As a professional ceiling and partition contractor in Dubai, Westline Technical Services delivers technically sound installations with accurate alignment and clean finishing. Our team ensures all works comply with approved project specifications, safety requirements, and local regulations.",
+          "We coordinate closely with MEP, HVAC, and lighting teams to ensure seamless integration of ceiling and partition systems without conflicts or delays during project execution."
+        ]
+      },
+      "contentThree": {
+        "heading": "Why Choose Our Ceiling & Partition Works",
+        "paragraphs": [
+          "Our false ceiling and partition solutions are designed to enhance space functionality, comfort, and visual appeal through durable construction and precise installation.",
+          "With experienced technical teams and structured coordination, we deliver reliable ceiling and partition systems that support long-term performance and adaptable interior layouts."
+        ]
+      },
+      "bannerImage": "/assets/images/services/banner.webp"
+    },
+    {
+      "slug": "electrical-lighting-mep-coordination",
+      "title": "Electrical, Lighting & MEP Coordination",
+      "metaTitle": "Interior Design Services | Electrical Lighting & MEP Work",
+      "metaDescription": "From lighting to MEP, Westline delivers full interior design services. We ensure safety and style in every detail. Schedule your expert site visit today!",
+      "heroImage": "/assets/images/services/electrical-lighting-mep-coordination.webp",
+      "overviewImage": "/assets/images/services/electrical-lighting-mep-coordination.webp",
+      "shortDescription": "Complete electrical, lighting, HVAC, and plumbing coordination delivered with precision to ensure seamless integration, system efficiency, and long-term performance within interior fit-out projects.",
+      "contentOne": {
+        "heading": "Electrical, Lighting & MEP Coordination",
+        "paragraphs": [
+          "At Westline Technical Services, we manage complete electrical, lighting, HVAC, and plumbing coordination as part of our interior fit-out services. Our team ensures seamless integration of all MEP systems while maintaining clean finishes, functional layouts, and system efficiency.",
+          "All electrical and MEP works are carefully executed in alignment with approved interior layouts to avoid service clashes and ensure safe, reliable, and long-term system performance."
+        ]
+      },
+      "gallery": [
+        {
+          "id": 1,
+          "title": "",
+          "image": "/assets/images/services/mep-1.webp"
+        },
+        {
+          "id": 2,
+          "title": "",
+          "image": "/assets/images/services/mep-2.webp"
+        },
+        {
+          "id": 3,
+          "title": "",
+          "image": "/assets/images/services/mep-3.webp"
+        },
+        {
+          "id": 4,
+          "title": "",
+          "image": "/assets/images/services/mep-4.webp"
+        },
+        {
+          "id": 5,
+          "title": "",
+          "image": "/assets/images/services/mep-5.webp"
+        },
+        {
+          "id": 6,
+          "title": "",
+          "image": "/assets/images/services/mep-6.webp"
+        }
+      ],
+      "contentTwo": {
+        "heading": "MEP Coordination Company in Dubai",
+        "paragraphs": [
+          "As part of our fit-out execution services in Dubai, Westline Technical Services provides structured MEP coordination to ensure smooth workflow and compliance with technical standards and project specifications.",
+          "Our team works closely with all trades and consultants to ensure proper service routing, accurate installation, and coordination across electrical, HVAC, plumbing, and lighting systems. We follow approved drawings and conduct systematic quality checks to ensure reliable system performance."
+        ]
+      },
+      "contentThree": {
+        "heading": "Why Choose Our MEP Coordination",
+        "paragraphs": [
+          "Our organised MEP coordination approach ensures safe, efficient, and well-integrated building services across all interior environments.",
+          "With experienced technical teams and strong cross-trade coordination, we deliver MEP systems that support long-term operational efficiency and maintainability."
+        ]
+      },
+      "bannerImage": "/assets/images/services/banner.webp"
+    },
+    {
+      "slug": "flooring-wall-finishes-painting",
+      "title": "Flooring, Wall Finishes & Painting",
+      "metaTitle": "Best Interior Design | Flooring, Wall Finishes & Painting",
+      "metaDescription": "Upgrade your space with Westline’s best interior design finishes. From walls to floors, we add beauty and durability. Request your customized quote today!",
+      "heroImage": "/assets/images/services/flooring-wall-finishes-painting.webp",
+      "overviewImage": "/assets/images/services/flooring-wall-finishes-painting.webp",
+      "shortDescription": "High-quality flooring installation, decorative wall finishes, textures, and professional painting works delivered to enhance durability, consistency, and refined interior aesthetics.",
+      "contentOne": {
+        "heading": "Flooring, Wall Finishes & Painting",
+        "paragraphs": [
+          "At Westline Technical Services, we provide high-quality flooring installation, decorative wall finishes, textures, and professional painting works for both residential and commercial interiors. Our finishing services are designed to enhance surface durability while creating refined and visually balanced interior environments.",
+          "We work with a wide range of flooring materials, wall finishes, and paint systems to ensure consistent quality, precise execution, and visual harmony throughout the space."
+        ]
+      },
+      "gallery": [
+        {
+          "id": 1,
+          "title": "",
+          "image": "/assets/images/services/finish-1.webp"
+        },
+        {
+          "id": 2,
+          "title": "",
+          "image": "/assets/images/services/finish-2.webp"
+        },
+        {
+          "id": 3,
+          "title": "",
+          "image": "/assets/images/services/finish-3.webp"
+        },
+        {
+          "id": 4,
+          "title": "",
+          "image": "/assets/images/services/finish-4.webp"
+        },
+        {
+          "id": 5,
+          "title": "",
+          "image": "/assets/images/services/finish-5.webp"
+        },
+        {
+          "id": 6,
+          "title": "",
+          "image": "/assets/images/services/finish-6.webp"
+        }
+      ],
+      "contentTwo": {
+        "heading": "Finishing Works Company in Dubai",
+        "paragraphs": [
+          "As a professional finishing works company in Dubai, Westline Technical Services delivers precise application and premium-quality finishes across all interior surfaces. Our team ensures proper surface preparation, accurate material application, and long-lasting durability.",
+          "We strictly follow approved material specifications and execution standards to achieve uniform, high-quality results that meet both aesthetic and performance requirements."
+        ]
+      },
+      "contentThree": {
+        "heading": "Why Choose Our Finishing Services",
+        "paragraphs": [
+          "Our finishing expertise ensures clean execution, consistent quality, and refined visual appeal across floors, walls, and painted surfaces.",
+          "With skilled technical teams and strong quality control processes, we deliver finishing works that enhance the longevity and overall value of interior spaces."
+        ]
+      },
+      "bannerImage": "/assets/images/services/banner.webp"
+    },
+    {
+      "slug": "glass-metal-gypsum-works",
+      "title": "Glass, Metal & Gypsum Works",
+      "metaTitle": " Interior Design Company in Dubai | Glass & Gypsum Works",
+      "metaDescription": "As a top interior design company in Dubai, Westline provides expert glass, metal, and gypsum works. Add luxury to your interiors—book a free consultation now!",
+      "heroImage": "/assets/images/services/glass-metal-gypsum-works.webp",
+      "overviewImage": "/assets/images/services/glass-metal-gypsum-works.webp",
+      "shortDescription": "Specialist glass, metal, and gypsum works designed to enhance spatial definition, structural detailing, and modern visual character within residential and commercial interiors.",
+      "contentOne": {
+        "heading": "Glass, Metal & Gypsum Works",
+        "paragraphs": [
+          "At Westline Technical Services, we design and install glass partitions, metal features, and gypsum works that enhance interior structure and visual detailing. These elements help define spaces while adding a modern sense of character, depth, and refinement.",
+          "Our glass, metal, and gypsum works support both functional zoning and decorative enhancement across residential and commercial interiors, ensuring balanced integration with the overall interior design."
+        ]
+      },
+      "gallery": [
+        {
+          "id": 1,
+          "title": "",
+          "image": "/assets/images/services/glass-1.webp"
+        },
+        {
+          "id": 2,
+          "title": "",
+          "image": "/assets/images/services/glass-2.webp"
+        },
+        {
+          "id": 3,
+          "title": "",
+          "image": "/assets/images/services/glass-3.webp"
+        },
+        {
+          "id": 4,
+          "title": "",
+          "image": "/assets/images/services/glass-4.webp"
+        },
+        {
+          "id": 5,
+          "title": "",
+          "image": "/assets/images/services/glass-5.webp"
+        },
+        {
+          "id": 6,
+          "title": "",
+          "image": "/assets/images/services/glass-6.webp"
+        }
+      ],
+      "contentTwo": {
+        "heading": "Glass, Metal & Gypsum Company in Dubai",
+        "paragraphs": [
+          "As a specialist interior works contractor in Dubai, Westline Technical Services delivers precise installation with clean finishing and accurate detailing across all glass, metal, and gypsum elements.",
+          "Our team ensures safe handling of materials and coordinates closely with other trades to achieve seamless integration within the overall fit-out process, maintaining quality and consistency throughout execution."
+        ]
+      },
+      "contentThree": {
+        "heading": "Why Choose Our Glass, Metal & Gypsum Works",
+        "paragraphs": [
+          "Our expertise in detailing and execution ensures durable, modern, and visually refined interior elements that enhance both functionality and aesthetics.",
+          "With experienced technical teams and structured coordination, we deliver high-quality glass, metal, and gypsum works that align with design intent and long-term performance requirements."
+        ]
+      },
+      "bannerImage": "/assets/images/services/banner.webp"
+    },
+    {
+      "slug": "renovation-refurbishment-works",
+      "title": "Renovation & Refurbishment Works",
+      "metaTitle": "Top Interior Design Company in Dubai | Renovation Experts",
+      "metaDescription": "Westline is the top interior design company in Dubai, specializing in renovation works. Refresh your interiors with us. Contact for a design quote now!",
+      "heroImage": "/assets/images/services/renovation-refurbishment-works.webp",
+      "overviewImage": "/assets/images/services/renovation-refurbishment-works.webp",
+      "shortDescription": "Complete renovation and refurbishment services delivered to upgrade existing interiors with improved layouts, modern finishes, and enhanced functionality for residential and commercial spaces.",
+      "contentOne": {
+        "heading": "Renovation & Refurbishment Works",
+        "paragraphs": [
+          "At Westline Technical Services, we provide complete renovation and refurbishment services to upgrade existing residential and commercial interiors. Our scope of work includes layout modifications, finish upgrades, and comprehensive interior improvements designed to modernise and enhance space functionality.",
+          "We ensure smooth project execution with minimal disruption to ongoing operations or occupancy, while delivering efficient, well-coordinated, and functional interior environments."
+        ]
+      },
+      "gallery": [
+        {
+          "id": 1,
+          "title": "",
+          "image": "/assets/images/services/reno-1.webp"
+        },
+        {
+          "id": 2,
+          "title": "",
+          "image": "/assets/images/services/reno-2.webp"
+        },
+        {
+          "id": 3,
+          "title": "",
+          "image": "/assets/images/services/reno-3.webp"
+        },
+        {
+          "id": 4,
+          "title": "",
+          "image": "/assets/images/services/reno-4.webp"
+        },
+        {
+          "id": 5,
+          "title": "",
+          "image": "/assets/images/services/reno-5.webp"
+        },
+        {
+          "id": 6,
+          "title": "",
+          "image": "/assets/images/services/reno-6.webp"
+        }
+      ],
+      "contentTwo": {
+        "heading": "Renovation Company in Dubai",
+        "paragraphs": [
+          "As a professional renovation and refurbishment company in Dubai, Westline Technical Services manages full project execution through structured planning, site supervision, and coordinated trade management.",
+          "Our team focuses on delivering quality upgrades and timely completion while maintaining project safety, compliance, and quality standards throughout the renovation process."
+        ]
+      },
+      "contentThree": {
+        "heading": "Why Choose Our Renovation Services",
+        "paragraphs": [
+          "Our renovation approach ensures efficient transformation of existing spaces with consistent quality, practical planning, and professional execution.",
+          "With experienced technical teams and controlled workflows, we deliver refurbishment solutions that enhance interior performance, aesthetics, and long-term usability."
+        ]
+      },
+      "bannerImage": "/assets/images/services/banner.webp"
+    },
+    {
+      "slug": "vastu-feng-shui-works",
+      "title": "Vastu & Feng Shui Works",
+      "metaTitle": "Interior Design Services | Vastu & Feng Shui Solutions",
+      "metaDescription": "Balance your environment with our professional interior design services. Westline aligns your spaces with Vastu & Feng Shui. Book your consultation today!",
+      "heroImage": "/assets/images/services/vastu-feng-shui-works.webp",
+      "overviewImage": "/assets/images/services/vastu-feng-shui-works.webp",
+      "shortDescription": "Vastu and Feng Shui-based interior layout guidance integrated with modern design and functionality to enhance spatial balance, energy flow, and harmonious living and working environments.",
+      "contentOne": {
+        "heading": "Vastu & Feng Shui Works",
+        "paragraphs": [
+          "At Westline Technical Services, we offer Vastu and Feng Shui-based layout guidance to enhance spatial balance and improve energy flow within interior environments. These traditional principles are applied thoughtfully without affecting modern design standards, comfort, or functionality.",
+          "Our approach focuses on integrating Vastu and Feng Shui guidelines into practical interior execution for both residential and commercial spaces, ensuring harmony between design intent and functional requirements."
+        ]
+      },
+      "gallery": [
+        {
+          "id": 1,
+          "title": "",
+          "image": "/assets/images/services/vastu-1.webp"
+        },
+        {
+          "id": 2,
+          "title": "",
+          "image": "/assets/images/services/vastu-2.webp"
+        },
+        {
+          "id": 3,
+          "title": "",
+          "image": "/assets/images/services/vastu-3.webp"
+        },
+        {
+          "id": 4,
+          "title": "",
+          "image": "/assets/images/services/vastu-4.webp"
+        },
+        {
+          "id": 5,
+          "title": "",
+          "image": "/assets/images/services/vastu-5.webp"
+        },
+        {
+          "id": 6,
+          "title": "",
+          "image": "/assets/images/services/vastu-6.webp"
+        }
+      ],
+      "contentTwo": {
+        "heading": "Vastu & Feng Shui Works in Dubai",
+        "paragraphs": [
+          "As part of our interior fit-out services in Dubai, Westline Technical Services integrates Vastu and Feng Shui guidance within modern interior layouts. Our team ensures compatibility with functional planning, technical execution, and project requirements.",
+          "We apply these principles carefully and selectively to support balanced, harmonious, and comfortable interior environments without compromising usability or construction practicality."
+        ]
+      },
+      "contentThree": {
+        "heading": "Why Choose Our Vastu & Feng Shui Works",
+        "paragraphs": [
+          "Our balanced approach combines traditional Vastu and Feng Shui principles with modern fit-out execution, ensuring harmony without disrupting contemporary design or functionality.",
+          "With thoughtful planning and practical implementation, we deliver interior environments that support well-being, efficiency, and long-term comfort."
+        ]
+      },
+      "bannerImage": "/assets/images/services/banner.webp"
+    }
+  ]
+}

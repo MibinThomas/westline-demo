@@ -1,0 +1,159 @@
+{
+  "filters": [
+    "All",
+    "Custom Furniture",
+    "Electrical Lighting & MEP",
+    "False Ceiling and Partition",
+    "Flooring, Wall Finishes & Painting",
+    "Glass, Metal & Gypsum Works",
+    "Interior Fitout",
+    "Renovation & Refurbishment Works",
+    "Residential Interiors"
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "slug": "custom-furniture",
+      "title": "Custom Furniture",
+      "image": "/assets/Projects/Custom Furniture/WhatsApp Image 2024-11-09 at 11.31.24.jpeg",
+      "category": "Custom Furniture",
+      "heroImage": "/assets/Projects/Custom Furniture/WhatsApp Image 2024-11-09 at 11.31.24.jpeg",
+      "description": "Bespoke furniture solutions tailored to specific interior needs, combining craftsmanship with high-quality materials for a unique functional aesthetic.",
+      "gallery": [
+        "/assets/Projects/Custom Furniture/WhatsApp Image 2024-11-09 at 11.31.24.jpeg",
+        "/assets/Projects/Custom Furniture/WhatsApp Image 2024-11-09 at 11.31.25 (1).jpeg",
+        "/assets/Projects/Custom Furniture/WhatsApp Image 2024-11-09 at 11.31.25.jpeg",
+        "/assets/Projects/Custom Furniture/WhatsApp Image 2024-11-09 at 11.31.26.jpeg",
+        "/assets/Projects/Custom Furniture/WhatsApp Image 2025-08-28 at 09.16.31 (1).jpeg",
+        "/assets/Projects/Custom Furniture/WhatsApp Image 2025-08-28 at 09.16.35 (1).jpeg",
+        "/assets/Projects/Custom Furniture/WhatsApp Image 2025-08-28 at 09.16.35.jpeg",
+        "/assets/Projects/Custom Furniture/WhatsApp Image 2025-08-28 at 09.16.55.jpeg",
+        "/assets/Projects/Custom Furniture/WhatsApp Image 2025-08-30 at 05.53.18.jpeg",
+        "/assets/Projects/Custom Furniture/WhatsApp Image 2025-08-30 at 05.53.21 (1).jpeg"
+      ],
+      "colSpan": "lg:col-span-2",
+      "rowSpan": "lg:row-span-2"
+    },
+    {
+      "id": 2,
+      "slug": "electrical-lighting-mep",
+      "title": "Electrical Lighting & MEP",
+      "image": "/assets/Projects/Electrical Lighting & MEP/WhatsApp Image 2024-09-02 at 19.10.20 (1).jpeg",
+      "category": "Electrical Lighting & MEP",
+      "heroImage": "/assets/Projects/Electrical Lighting & MEP/WhatsApp Image 2024-09-02 at 19.10.20 (1).jpeg",
+      "description": "Comprehensive mechanical, electrical, and plumbing solutions that ensure seamless building infrastructure and sophisticated lighting design.",
+      "gallery": [
+        "/assets/Projects/Electrical Lighting & MEP/WhatsApp Image 2024-09-02 at 19.10.20 (1).jpeg",
+        "/assets/Projects/Electrical Lighting & MEP/WhatsApp Image 2024-09-07 at 18.15.05.jpeg",
+        "/assets/Projects/Electrical Lighting & MEP/WhatsApp Image 2025-04-30 at 06.59.50.jpeg",
+        "/assets/Projects/Electrical Lighting & MEP/WhatsApp Image 2025-05-02 at 12.04.10.jpeg",
+        "/assets/Projects/Electrical Lighting & MEP/WhatsApp Image 2025-05-02 at 12.04.11 (1).jpeg",
+        "/assets/Projects/Electrical Lighting & MEP/WhatsApp Image 2025-05-02 at 12.04.16 (1).jpeg",
+        "/assets/Projects/Electrical Lighting & MEP/WhatsApp Image 2025-05-02 at 12.08.41 (2).jpeg"
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "false-ceiling-partition",
+      "title": "False Ceiling and Partition",
+      "image": "/assets/Projects/False Ceiling and Partition/IMG20211003173210.jpg",
+      "category": "False Ceiling and Partition",
+      "heroImage": "/assets/Projects/False Ceiling and Partition/IMG20211003173210.jpg",
+      "description": "Advanced ceiling and partitioning works that redefine spatial structures with innovative designs and acoustic efficiency.",
+      "gallery": [
+        "/assets/Projects/False Ceiling and Partition/IMG20211003173210.jpg",
+        "/assets/Projects/False Ceiling and Partition/IMG20211003173509.jpg",
+        "/assets/Projects/False Ceiling and Partition/IMG20211003173530.jpg",
+        "/assets/Projects/False Ceiling and Partition/WhatsApp Image 2024-11-20 at 08.05.53 (1).jpeg",
+        "/assets/Projects/False Ceiling and Partition/WhatsApp Image 2024-11-20 at 08.05.53.jpeg",
+        "/assets/Projects/False Ceiling and Partition/WhatsApp Image 2025-03-15 at 17.37.15 (1).jpeg",
+        "/assets/Projects/False Ceiling and Partition/WhatsApp Image 2025-03-15 at 17.37.16 (1).jpeg"
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "flooring-wall-finishes-painting",
+      "title": "Flooring, Wall Finishes & Painting",
+      "image": "/assets/Projects/Flooring, Wall Finishes & Painting/WhatsApp Image 2024-09-14 at 19.44.55.jpeg",
+      "category": "Flooring, Wall Finishes & Painting",
+      "heroImage": "/assets/Projects/Flooring, Wall Finishes & Painting/WhatsApp Image 2024-09-14 at 19.44.55.jpeg",
+      "description": "High-end surface finishes including premium flooring, textured wall treatments, and professional painting for a polished look.",
+      "gallery": [
+        "/assets/Projects/Flooring, Wall Finishes & Painting/WhatsApp Image 2024-09-14 at 19.44.55.jpeg",
+        "/assets/Projects/Flooring, Wall Finishes & Painting/WhatsApp Image 2024-09-14 at 19.44.56 (1).jpeg",
+        "/assets/Projects/Flooring, Wall Finishes & Painting/WhatsApp Image 2024-09-20 at 08.18.12.jpeg",
+        "/assets/Projects/Flooring, Wall Finishes & Painting/WhatsApp Image 2024-09-29 at 17.50.37 (1).jpeg",
+        "/assets/Projects/Flooring, Wall Finishes & Painting/WhatsApp Image 2024-09-29 at 17.50.37 (2).jpeg"
+      ],
+      "rowSpan": "lg:row-span-2"
+    },
+    {
+      "id": 5,
+      "slug": "glass-metal-gypsum-works",
+      "title": "Glass, Metal & Gypsum Works",
+      "image": "/assets/Projects/Glass, Metal & Gypsum Works/01 (11).jpeg",
+      "category": "Glass, Metal & Gypsum Works",
+      "heroImage": "/assets/Projects/Glass, Metal & Gypsum Works/01 (11).jpeg",
+      "description": "Specialized architectural works featuring custom glass installations, precision metalwork, and versatile gypsum partitions.",
+      "gallery": [
+        "/assets/Projects/Glass, Metal & Gypsum Works/01 (11).jpeg",
+        "/assets/Projects/Glass, Metal & Gypsum Works/02.jpg",
+        "/assets/Projects/Glass, Metal & Gypsum Works/03.jpg",
+        "/assets/Projects/Glass, Metal & Gypsum Works/WhatsApp Image 2024-09-29 at 17.50.38.jpeg",
+        "/assets/Projects/Glass, Metal & Gypsum Works/WhatsApp Image 2024-09-29 at 17.50.39 (1).jpeg"
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "interior-fitout",
+      "title": "Interior Fitout",
+      "image": "/assets/Projects/Interior Fitout/01.jpg",
+      "category": "Interior Fitout",
+      "heroImage": "/assets/Projects/Interior Fitout/01.jpg",
+      "description": "Turnkey interior fit-out services that transform empty shells into functional, high-end commercial and retail spaces.",
+      "gallery": [
+        "/assets/Projects/Interior Fitout/01.jpg",
+        "/assets/Projects/Interior Fitout/02.jpg",
+        "/assets/Projects/Interior Fitout/05.jpg",
+        "/assets/Projects/Interior Fitout/06.jpg",
+        "/assets/Projects/Interior Fitout/07.jpg",
+        "/assets/Projects/Interior Fitout/08.jpg"
+      ],
+      "colSpan": "lg:col-span-2"
+    },
+    {
+      "id": 7,
+      "slug": "renovation-refurbishment-works",
+      "title": "Renovation & Refurbishment Works",
+      "image": "/assets/Projects/Renovation & Refurbishment Works/WhatsApp Image 2024-05-11 at 08.59.56 (1).jpeg",
+      "category": "Renovation & Refurbishment Works",
+      "heroImage": "/assets/Projects/Renovation & Refurbishment Works/WhatsApp Image 2024-05-11 at 08.59.56 (1).jpeg",
+      "description": "Professional renovation services focused on upgrading and modernizing existing interiors with minimal disruption.",
+      "gallery": [
+        "/assets/Projects/Renovation & Refurbishment Works/WhatsApp Image 2024-05-11 at 08.59.56 (1).jpeg",
+        "/assets/Projects/Renovation & Refurbishment Works/WhatsApp Image 2025-01-03 at 14.36.04.jpeg",
+        "/assets/Projects/Renovation & Refurbishment Works/WhatsApp Image 2025-01-03 at 14.36.05 (1).jpeg",
+        "/assets/Projects/Renovation & Refurbishment Works/WhatsApp Image 2025-01-03 at 14.36.05.jpeg"
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "residential-interiors",
+      "title": "Residential Interiors",
+      "image": "/assets/Projects/Residential Interiors/01.jpg",
+      "category": "Residential Interiors",
+      "heroImage": "/assets/Projects/Residential Interiors/01.jpg",
+      "description": "Personalized interior design and execution for luxury homes, focusing on comfort, elegance, and lifestyle optimization.",
+      "gallery": [
+        "/assets/Projects/Residential Interiors/01.jpg",
+        "/assets/Projects/Residential Interiors/02.jpg",
+        "/assets/Projects/Residential Interiors/03.jpg",
+        "/assets/Projects/Residential Interiors/04.jpg",
+        "/assets/Projects/Residential Interiors/17.jpg",
+        "/assets/Projects/Residential Interiors/18.jpg"
+      ],
+      "colSpan": "lg:col-span-2",
+      "rowSpan": "lg:row-span-2"
+    }
+  ]
+}
